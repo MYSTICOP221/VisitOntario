@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    text-align: center;
+    font-family: "Lato", sans-serif;
+    background: linear-gradient(135deg, #A8DADC, #457B9D, #1D3557);
+    color: #F1FAEE;
+}
+
+
+.main {
+    background-image: url(images/ca.webp);
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    padding: 60px 20px;
+    margin: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 2px 2px 4px blue;
+}
+
+.main h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+.main h2 {
+    font-size: 1.5rem;
+    margin: 10px 0 0 0;
+}
+
+
+.t2 {
+    margin: 30px 0;
+}
+
+.t2 h2 {
+    font-size: 2rem;
+    color: #F4A261;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+
+.body-b {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    column-gap: 40px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.body-b div {
+    background: rgba(241, 250, 238, 0.1);
+    padding: 20px;
+    border-radius: 20px;
+    width: 220px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.body-b div:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.4);
+}
+
+h4 {
+    font-weight: bold;
+    margin: 10px 0 5px 0;
+}
+
+
+.ig {
+    border: 2px solid #F1FAEE;
+    border-radius: 50%;
+    width: 180px;
+    height: 180px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ig:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.4);
+}
+
+
+.trd {
+    padding: 20px;
+    border-radius: 40px;
+    display: inline-flex;
+    column-gap: 20px;
+    align-items: center;
+    justify-content: center;
+    border: solid 4px #F4A261;
+    margin: 30px auto;
+    background: rgba(241,250,238,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.trd:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+}
+
+
+a {
+    text-decoration: none;
+    color: #F4A261;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #E63946;
+}
+
+
+.tig {
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    object-fit: cover;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tig:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+}
